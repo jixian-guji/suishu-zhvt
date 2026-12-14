@@ -1,0 +1,12 @@
+# 编译中间产物
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# 系统文件
+Thumbs.db
+Desktop.ini
